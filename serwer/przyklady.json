@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "nazwa": "Zakupy na tydzień",
+    "dataUtworzenia": "2026-12-18T10:00:00.000Z",
+    "dataZakupow": "2026-12-21",
+    "budzet": 120,
+    "sklepInfo": {
+      "nazwa": "Lidl",
+      "adres": ""
+    },
+    "produkty": [
+      {
+        "id": 1,
+        "nazwa": "Chleb żytni",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "cena": 6.49,
+        "kategoria": [
+          "Pieczywo"
+        ],
+        "czyKupiony": false,
+        "notatka": ""
+      },
+      {
+        "id": 2,
+        "nazwa": "Mleko 2%",
+        "ilosc": 2,
+        "jednostka": "l",
+        "cena": 3.79,
+        "kategoria": [
+          "Nabiał"
+        ],
+        "czyKupiony": false,
+        "notatka": ""
+      },
+      {
+        "id": 3,
+        "nazwa": "Pomidory malinowe",
+        "ilosc": 0.75,
+        "jednostka": "kg",
+        "cena": 11.99,
+        "kategoria": [
+          "Warzywa"
+        ],
+        "czyKupiony": false,
+        "notatka": ""
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nazwa": "Po drodze do domu",
+    "dataUtworzenia": "2026-12-18T10:00:00.000Z",
+    "dataZakupow": null,
+    "budzet": null,
+    "sklepInfo": {
+      "nazwa": "Sklep osiedlowy",
+      "adres": ""
+    },
+    "produkty": [
+      {
+        "id": 4,
+        "nazwa": "Jajka",
+        "ilosc": 1,
+        "jednostka": "op.",
+        "cena": 11.49,
+        "kategoria": [
+          "Nabiał"
+        ],
+        "czyKupiony": false,
+        "notatka": ""
+      },
+      {
+        "id": 5,
+        "nazwa": "Sok pomarańczowy",
+        "ilosc": 1,
+        "jednostka": "l",
+        "cena": 8.99,
+        "kategoria": [
+          "Napoje"
+        ],
+        "czyKupiony": false,
+        "notatka": ""
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nazwa": "Wieczór z pizzą",
+    "dataUtworzenia": "2026-12-18T10:00:00.000Z",
+    "dataZakupow": "2026-12-27",
+    "budzet": 60,
+    "sklepInfo": {
+      "nazwa": "Biedronka",
+      "adres": ""
+    },
+    "produkty": [
+      {
+        "id": 6,
+        "nazwa": "Mąka typ 00",
+        "ilosc": 1,
+        "jednostka": "kg",
+        "cena": 6.99,
+        "kategoria": [
+          "Produkty sypkie"
+        ],
+        "czyKupiony": false,
+        "notatka": ""
+      },
+      {
+        "id": 7,
+        "nazwa": "Mozzarella",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "cena": 4.99,
+        "kategoria": [
+          "Nabiał"
+        ],
+        "czyKupiony": false,
+        "notatka": ""
+      },
+      {
+        "id": 8,
+        "nazwa": "Passata",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "cena": 7.59,
+        "kategoria": [
+          "Przetwory"
+        ],
+        "czyKupiony": false,
+        "notatka": ""
+      }
+    ]
+  }
+]
